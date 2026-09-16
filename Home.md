@@ -1,7 +1,7 @@
 Welcome to the BronxPrEPreach wiki!
 
 
-Our Project Approach
+### **Our Project Approach**
 
 We are applying system dynamics group model building (SD GMB) to support community-engaged mixed-methods implementation research to inform HIV prevention strategies for persons who are at risk of HIV in the Bronx.
 
