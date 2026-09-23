@@ -1,4 +1,4 @@
-## Welcome to the BronxPrEPreach wiki!
+### Welcome to the BronxPrEPreach!
 
 
 ### **Our Project Approach**
